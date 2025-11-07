@@ -1,0 +1,19 @@
+{
+  "yacl3.config.spw-gps:config.category.main": "Teh Setingz",
+  "yacl3.config.spw-gps:config.showHud": "show hud teh lulz",
+  "yacl3.config.spw-gps:config.navbarX": "Position X 4 realz",
+  "yacl3.config.spw-gps:config.navbarY": "Position Y no wai",
+  "yacl3.config.spw-gps:config.navbarColor": "Teh backround colur",
+  "yacl3.config.spw-gps:config.redColor": "Teh red thread colur",
+  "yacl3.config.spw-gps:config.redName": "Teh red thread naem",
+  "yacl3.config.spw-gps:config.redSeparator": "Teh red separatur",
+  "yacl3.config.spw-gps:config.greenColor": "Teh green thread colur",
+  "yacl3.config.spw-gps:config.greenName": "Teh green thread naem",
+  "yacl3.config.spw-gps:config.greenSeparator": "Teh green separatur",
+  "yacl3.config.spw-gps:config.yellowColor": "Teh yelo thread colur",
+  "yacl3.config.spw-gps:config.yellowName": "Teh yelo thread naem",
+  "yacl3.config.spw-gps:config.yellowSeparator": "Teh yelo separatur",
+  "yacl3.config.spw-gps:config.blueColor": "Teh blu thread colur",
+  "yacl3.config.spw-gps:config.blueName": "Teh blu thread naem",
+  "yacl3.config.spw-gps:config.blueSeparator": "Teh blu separatur"
+}

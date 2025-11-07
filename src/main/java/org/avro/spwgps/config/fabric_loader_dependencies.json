@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "overrides": {
+    "spw-gps": {
+      "-depends": {
+        "adventure-platform-fabric": "*"
+      }
+    }
+  }
+}

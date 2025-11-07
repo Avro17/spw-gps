@@ -1,0 +1,19 @@
+{
+  "yacl3.config.spw-gps:config.category.main": "Настройки",
+  "yacl3.config.spw-gps:config.showHud": "Показать HUD",
+  "yacl3.config.spw-gps:config.navbarX": "Позиция X",
+  "yacl3.config.spw-gps:config.navbarY": "Позиция Y",
+  "yacl3.config.spw-gps:config.navbarColor": "Цвет фона",
+  "yacl3.config.spw-gps:config.redColor": "Цвет красной ветки",
+  "yacl3.config.spw-gps:config.redName": "Название красной ветки",
+  "yacl3.config.spw-gps:config.redSeparator": "Разделитель красной",
+  "yacl3.config.spw-gps:config.greenColor": "Цвет зеленой ветки",
+  "yacl3.config.spw-gps:config.greenName": "Название зеленой ветки",
+  "yacl3.config.spw-gps:config.greenSeparator": "Разделитель зеленой",
+  "yacl3.config.spw-gps:config.yellowColor": "Цвет желтой ветки",
+  "yacl3.config.spw-gps:config.yellowName": "Название желтой ветки",
+  "yacl3.config.spw-gps:config.yellowSeparator": "Разделитель желтой",
+  "yacl3.config.spw-gps:config.blueColor": "Цвет синей ветки",
+  "yacl3.config.spw-gps:config.blueName": "Название синей ветки",
+  "yacl3.config.spw-gps:config.blueSeparator": "Разделитель синей"
+}
