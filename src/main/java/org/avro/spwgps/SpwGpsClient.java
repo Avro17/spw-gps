@@ -116,12 +116,12 @@ public class SpwGpsClient implements ClientModInitializer {
             if (!config.showHud) return false;
 
             ClientPlayerEntity player = MinecraftClient.getInstance().player;
-            if (player == null || player.clientWorld == null) {
+            if (player == null || player.getEntityWorld() == null) {
                 return false;
             }
 
             // Только в Nether
-            if (player.clientWorld.getRegistryKey() != World.NETHER) {
+            if (player.getEntityWorld().getRegistryKey() != World.NETHER) {
                 return false;
             }
 

@@ -1,5 +1,5 @@
 plugins {
-    id 'fabric-loom' version '1.9.2'
+    id 'fabric-loom' version '1.15.3'
     id 'maven-publish'
 }
 
@@ -12,7 +12,10 @@ base {
 
 repositories {
     maven {
-        url = "https://maven.wispforest.io"
+        url = "https://maven.wispforest.io/releases"
+    }
+    maven {
+        url = "https://jitpack.io"  // ДОБАВЛЕНО: Необходимо для kdl4j
     }
     maven {
         url = "https://maven.isxander.dev/releases"

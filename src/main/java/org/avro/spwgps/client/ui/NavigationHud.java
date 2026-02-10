@@ -29,7 +29,7 @@ public class NavigationHud extends FlowLayout {
     }
 
     @Override
-    public void draw(OwoUIDrawContext context, int mouseX, int mouseY, float partialTicks, float delta) {
+    public void draw(OwoUIGraphics context, int mouseX, int mouseY, float partialTicks, float delta) {
         if (SpwGpsClient.shouldShowHud()) {
             super.draw(context, mouseX, mouseY, partialTicks, delta);
         }
@@ -53,7 +53,7 @@ public class NavigationHud extends FlowLayout {
                 }
 
                 ClientPlayerEntity player = MinecraftClient.getInstance().player;
-                if (player == null || player.clientWorld == null) {
+                if (player == null || player.getEntityWorld() == null) {
                     this.text = Text.empty();
                     return;
                 }
@@ -64,7 +64,7 @@ public class NavigationHud extends FlowLayout {
                     return;
                 }
 
-                World world = player.clientWorld;
+                World world = (World) player.getEntityWorld();
                 double x = player.getX();
                 double z = player.getZ();
 
@@ -80,40 +80,5 @@ public class NavigationHud extends FlowLayout {
                 this.text = Text.empty();
             }
         }
-    }
-
-    public static class GpsComponents {
-        public static final Surface ROUNDED_PANEL = (context, component) -> {
-            try {
-                if (!SpwGpsClient.shouldShowHud()) {
-                    return;
-                }
-
-                GpsConfig config = GpsConfig.INSTANCE;
-                if (config == null || config.navbarColor == null) {
-                    context.fill(component.x(), component.y(), component.x() + component.width(), component.y() + component.height(), 0x80000000);
-                    return;
-                }
-
-                int color = config.navbarColor.getRGB();
-                int x = component.x();
-                int y = component.y();
-                int width = component.width();
-                int height = component.height();
-                int radius = 3;
-
-                // Скругленные углы
-                context.fill(x + radius, y, x + width - radius, y + height, color);
-                context.fill(x, y + radius, x + width, y + height - radius, color);
-
-                // Углы
-                context.fill(x, y, x + radius, y + radius, color);
-                context.fill(x + width - radius, y, x + width, y + radius, color);
-                context.fill(x, y + height - radius, x + radius, y + height, color);
-                context.fill(x + width - radius, y + height - radius, x + width, y + height, color);
-            } catch (Exception e) {
-                context.fill(component.x(), component.y(), component.x() + component.width(), component.y() + component.height(), 0x80000000);
-            }
-        };
     }
 }
