@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "spw-gps",
+  "version": "${version}",
+  "name": "SPWorlds GPS",
+  "description": "Навигатор для серверов SPWorlds",
+  "authors": [
+    "Avro170, Furrc, DocPaint"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/spw-gps",
+    "sources": "https://github.com/avro17/spw-gps",
+    "issues": "https://github.com/avro17/spw-gps/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/spw-gps/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "org.avro.spwgps.SpwGpsClient"
+    ],
+    "modmenu": [
+      "org.avro.spwgps.config.ModMenuIntegration"
+    ]
+  },
+  "custom": {
+    "modmenu": {
+      "badges": ["client"],
+      "links": {
+        "modmenu.github_releases": "https://github.com/avro17/spw-gps/releases",
+        "modmenu.modrinth": "https://modrinth.com/mod/spw-gps"
+      }
+    }
+  },
+  "mixins": [
+    "spw-gps.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.169.0+26.3",
+    "yet_another_config_lib_v3": ">=3.9.12+26.3"
+  },
+  "suggests": {
+    "modmenu": ">=12.0.0"
+  }
+}

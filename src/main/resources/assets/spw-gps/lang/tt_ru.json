@@ -1,0 +1,19 @@
+{
+  "yacl3.config.spw-gps:config.category.main": "Параметрлар",
+  "yacl3.config.spw-gps:config.showHud": "HUD-ны күрсәтү",
+  "yacl3.config.spw-gps:config.navbarX": "X позициясы",
+  "yacl3.config.spw-gps:config.navbarY": "Y позициясы",
+  "yacl3.config.spw-gps:config.navbarColor": "Фон төсе",
+  "yacl3.config.spw-gps:config.redColor": "Кызыл йол төсе",
+  "yacl3.config.spw-gps:config.redName": "Кызыл йол исеме",
+  "yacl3.config.spw-gps:config.redSeparator": "Кызыл ажыратучы",
+  "yacl3.config.spw-gps:config.greenColor": "Яшел йол төсе",
+  "yacl3.config.spw-gps:config.greenName": "Яшел йол исеме",
+  "yacl3.config.spw-gps:config.greenSeparator": "Яшел ажыратучы",
+  "yacl3.config.spw-gps:config.yellowColor": "Сары йол төсе",
+  "yacl3.config.spw-gps:config.yellowName": "Сары йол исеме",
+  "yacl3.config.spw-gps:config.yellowSeparator": "Сары ажыратучы",
+  "yacl3.config.spw-gps:config.blueColor": "Күк йол төсе",
+  "yacl3.config.spw-gps:config.blueName": "Күк йол исеме",
+  "yacl3.config.spw-gps:config.blueSeparator": "Күк ажыратучы"
+}

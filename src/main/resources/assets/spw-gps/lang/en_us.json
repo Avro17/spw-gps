@@ -1,0 +1,19 @@
+{
+  "yacl3.config.spw-gps:config.category.main": "Settings",
+  "yacl3.config.spw-gps:config.showHud": "Show HUD",
+  "yacl3.config.spw-gps:config.navbarX": "Position X",
+  "yacl3.config.spw-gps:config.navbarY": "Position Y",
+  "yacl3.config.spw-gps:config.navbarColor": "Background Color",
+  "yacl3.config.spw-gps:config.redColor": "Red Thread Color",
+  "yacl3.config.spw-gps:config.redName": "Red Thread Name",
+  "yacl3.config.spw-gps:config.redSeparator": "Red Separator",
+  "yacl3.config.spw-gps:config.greenColor": "Green Thread Color",
+  "yacl3.config.spw-gps:config.greenName": "Green Thread Name",
+  "yacl3.config.spw-gps:config.greenSeparator": "Green Separator",
+  "yacl3.config.spw-gps:config.yellowColor": "Yellow Thread Color",
+  "yacl3.config.spw-gps:config.yellowName": "Yellow Thread Name",
+  "yacl3.config.spw-gps:config.yellowSeparator": "Yellow Separator",
+  "yacl3.config.spw-gps:config.blueColor": "Blue Thread Color",
+  "yacl3.config.spw-gps:config.blueName": "Blue Thread Name",
+  "yacl3.config.spw-gps:config.blueSeparator": "Blue Separator"
+}
